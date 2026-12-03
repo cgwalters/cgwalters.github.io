@@ -34,7 +34,7 @@ repurposed it to be my "personal LLM harness".
 
 ## Lifecycle of issue to PR
 
-95% of my personal harness works is public and FOSS, but basically
+95% of my personal harness work is public and FOSS, but basically
 it supports a generic "issue to PR" style flow that can operate roughly like this:
 
 - I assign a task (or, a coordinator agent might decide to do that)
@@ -81,10 +81,9 @@ when you're using this clearly separate account.
 It's nice to give your agent harness the ability to just iterate on its
 own tools in its own git repositories.
 
-When you dig in though of course, a key thing my harness does, as I mentioned
-in the [previous post](https://blog.verbum.org/2026/08/27/1936/), having a
+As I mentioned in the [previous post](https://blog.verbum.org/2026/08/27/1936/), my harness uses a
 [safe outputs](https://github.github.com/gh-aw/reference/safe-outputs/) style
-system that restricts what a particular task can do is really pretty essential
+system that restricts what a particular task can do. This is really pretty essential,
 as opposed to just allowing arbitrary operations with its own account.
 
 ## Where you can't use a separate account, or it's too much overhead
